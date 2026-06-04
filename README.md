@@ -1,64 +1,62 @@
-# Daeyeon Kim - Public Career Index
+# 김대연 Public Career Index
 
-This repository is a public, sanitized index for my portfolio direction and
-representative engineering projects.
+이 저장소는 공개용 커리어/프로젝트 인덱스입니다. 자기소개서 원문, 증명서, 제출용 PDF, 회사별 지원 자료, private feedback은 `Career-private`에서 관리합니다.
 
-The private source repository contains personal documents, application drafts,
-evidence files, and submission-specific artifacts. Those materials are not
-published here.
+## 포지셔닝
 
-## Positioning
+AI 기능을 단순 데모가 아니라 실제 서비스 흐름으로 닫는 백엔드/제품 지향 개발자입니다. 모델 동작, API 계약, 런타임 상태, 운영 기준을 함께 설계하는 일에 강점을 둡니다.
 
-I build product-facing backend and AI application systems where model behavior,
-runtime contracts, data flow, and operational rules have to meet in one working
-service.
+> AI capability를 backend contract, runtime orchestration, evidence 기반 운영 기준 안에서 실제 제품 흐름으로 연결합니다.
 
-My current portfolio direction is:
-
-> Turning AI capability into reliable service flows through backend contracts,
-> agent/runtime orchestration, and evidence-based product operations.
-
-## Public Projects
+## 공개 프로젝트
 
 ### GigaStudy
 
-Six-track a cappella arrangement and practice studio.
+6트랙 아카펠라 편곡과 연습을 위한 웹 스튜디오입니다.
 
-- Public repo: https://github.com/daeyeonkkk/GigaStudy
-- Focus: FastAPI, React, audio timeline modeling, pitch/rhythm analysis,
-  storage abstraction, product reset from notation-first to practice-first flow
+- Repo: https://github.com/daeyeonkkk/GigaStudy
+- 핵심: FastAPI, React, audio timeline, pitch/rhythm scoring, storage abstraction
 
 ### DreamCatcher
 
-Personal pro-photo editing studio with a RunPod-oriented delivery flow.
+RunPod 기반 프로 사진 편집 Studio입니다.
 
-- Public repo: https://github.com/daeyeonkkk/DreamCatcher
-- Focus: full-stack studio UX, ComfyUI-backed image workflows, release
-  packaging, model readiness checks, operational validation gates
+- Repo: https://github.com/daeyeonkkk/DreamCatcher
+- 핵심: full-stack Studio UX, ComfyUI workflow, release packaging, model readiness
 
 ### SARVIS
 
-AIoT smart monitor-arm project combining mobile control, backend sessions,
-Jetson edge AI, and robot-arm control.
+AIoT 기반 사용자 인식 스마트 모니터암 프로젝트입니다.
 
-- Public repo: https://github.com/daeyeonkkk/SARVIS
-- Focus: React Native, Django/Channels, WebSocket integration, edge AI
-  coordination, PM handoff and multi-track integration
+- Repo: https://github.com/daeyeonkkk/SARVIS
+- 핵심: React Native, Django/Channels, WebSocket, Jetson edge AI, 통합 PM 역할
 
-## What Is Not Public
+### FINAI
 
-This repository intentionally excludes:
+AI 기반 맞춤형 금융상품 추천과 자산 관리 플랫폼입니다.
 
-- Personal certificates, transcripts, applications, and raw evidence files
-- Company-specific self-introduction drafts
-- Private feedback and submission artifacts
-- Live secrets, tokens, service credentials, and deployment keys
+- Repo: https://github.com/daeyeonkkk/FINAI
+- 핵심: Django REST, Vue, 금융감독원 API, AI 추천, 금융상품 중개 모델링
 
-Private materials are backed up separately and tracked in the private career
-repository.
+### MonET
 
-## Repository Boundary
+Unity Web 기반 금융 교육 러닝 게임입니다.
 
-Use this repository as a public map. Use each project repository for technical
-details. Do not treat this repository as the source of truth for private career
-writing or application materials.
+- Repo: https://github.com/daeyeonkkk/MonET
+- 핵심: Unity Web, Spring Boot, 금융 퀴즈/시뮬레이션 게임 루프
+
+### Theseus
+
+agentic development platform 프로젝트입니다.
+
+- Repo: https://github.com/daeyeonkkk/Theseus
+- 핵심: Spring API, FastAPI AI Core, Kafka event flow, RAG/tool planning
+
+## 공개하지 않는 자료
+
+- 개인 증명서, 성적/자격/어학 자료
+- 회사별 자기소개서 초안과 최종 제출본
+- private feedback, coaching note, 지원 전략
+- live secret, token, credential, 배포 key
+
+공개 repo는 소개와 검증 가능한 프로젝트 링크 중심으로 유지합니다.
