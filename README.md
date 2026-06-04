@@ -1,62 +1,74 @@
 # 김대연 Public Career Index
 
-이 저장소는 공개용 커리어/프로젝트 인덱스입니다. 자기소개서 원문, 증명서, 제출용 PDF, 회사별 지원 자료, private feedback은 `Career-private`에서 관리합니다.
+이 저장소는 공개 가능한 프로젝트와 커리어 서사를 한곳에 모은 index repo입니다. 자기소개서 원문, 회사별 지원 전략, 증빙 자료, private feedback, 민감한 개인 정보는 `Career-private`에서 관리합니다.
 
-## 포지셔닝
+## 한 줄 소개
 
-AI 기능을 단순 데모가 아니라 실제 서비스 흐름으로 닫는 백엔드/제품 지향 개발자입니다. 모델 동작, API 계약, 런타임 상태, 운영 기준을 함께 설계하는 일에 강점을 둡니다.
+AI 기능을 데모에서 끝내지 않고, backend contract, runtime orchestration, 검증 evidence, 운영 문서까지 연결해 실제 제품 흐름으로 만드는 개발자입니다.
 
-> AI capability를 backend contract, runtime orchestration, evidence 기반 운영 기준 안에서 실제 제품 흐름으로 연결합니다.
+제가 반복해서 다뤄온 문제는 다음과 같습니다.
 
-## 공개 프로젝트
+- 모델이나 API를 "호출"하는 것에서 멈추지 않고, 실패/검수/재시도/운영 경계를 설계하기
+- 사용자가 이해하는 product model과 내부 engine model을 분리하기
+- 빠른 프로토타입 이후에도 이어받을 수 있는 문서, 테스트, release gate 남기기
+- FE/BE/AI runtime/infra 사이의 계약을 작게 나누고 검증 가능하게 만들기
 
-### GigaStudy
+## 공개 프로젝트 맵
 
-6트랙 아카펠라 편곡과 연습을 위한 웹 스튜디오입니다.
+| 프로젝트 | 공개 repo | 공개 범위 | 핵심 키워드 |
+| --- | --- | --- | --- |
+| DreamCatcher | https://github.com/daeyeonkkk/DreamCatcher | 공개 가능한 full-stack source snapshot | AI photo studio, ComfyUI, RunPod, quality gate |
+| GigaStudy | https://github.com/daeyeonkkk/GigaStudy | 공개 가능한 full-stack source snapshot | a cappella studio, timeline, pitch/rhythm scoring |
+| SARVIS | https://github.com/daeyeonkkk/SARVIS | README + 실제 파일명 skeleton | AIoT, React Native, Django, Jetson, WebSocket |
+| FINAI | https://github.com/daeyeonkkk/FINAI | 공개 가능한 source snapshot | 금융상품 추천, Django REST, Vue, AI recommendation |
+| MonET | https://github.com/daeyeonkkk/MonET | README + 실제 파일명 skeleton | Unity Web game, Spring Boot, financial education |
+| Theseus | https://github.com/daeyeonkkk/Theseus | README + 실제 파일명 skeleton | agentic platform, Spring, FastAPI, Kafka, RAG |
 
-- Repo: https://github.com/daeyeonkkk/GigaStudy
-- 핵심: FastAPI, React, audio timeline, pitch/rhythm scoring, storage abstraction
+## 프로젝트별 포지셔닝
 
 ### DreamCatcher
 
-RunPod 기반 프로 사진 편집 Studio입니다.
+개인용 프로 사진 편집 Studio입니다. ComfyUI를 직접 노출하지 않고, Studio UI와 FastAPI backend가 RunPod GPU 환경, seed workflow, model readiness, quality evidence, delivery package를 조율합니다.
 
-- Repo: https://github.com/daeyeonkkk/DreamCatcher
-- 핵심: full-stack Studio UX, ComfyUI workflow, release packaging, model readiness
+강조하고 싶은 지점은 AI 이미지 생성 기능 자체보다, 모델 준비 상태와 배포 산출물을 검증 가능한 운영 흐름으로 묶었다는 점입니다.
+
+### GigaStudy
+
+6성부 아카펠라 편곡과 연습을 위한 shared timeline studio입니다. 녹음, 파일 업로드, MIDI/MusicXML/PDF import, AI generation 결과를 모두 `Studio -> Track -> Region -> PitchEvent` 모델로 정리합니다.
+
+강조하고 싶은 지점은 복잡한 음악 데이터를 사용자에게 보이는 하나의 product truth로 통합하고, 연습/채점/report까지 이어지는 흐름을 설계한 점입니다.
 
 ### SARVIS
 
-AIoT 기반 사용자 인식 스마트 모니터암 프로젝트입니다.
+얼굴/음성 인식 기반 AIoT 스마트 모니터링 프로젝트입니다. 모바일 앱, Django/Channels backend, Jetson edge AI, robot arm 제어가 연결된 구조입니다.
 
-- Repo: https://github.com/daeyeonkkk/SARVIS
-- 핵심: React Native, Django/Channels, WebSocket, Jetson edge AI, 통합 PM 역할
+SSAFY 정책과 팀 소스 보호를 위해 공개 repo에는 내부 코드 대신 실제 원본 파일명 skeleton과 README만 제공합니다.
 
 ### FINAI
 
-AI 기반 맞춤형 금융상품 추천과 자산 관리 플랫폼입니다.
+금융감독원 공개 데이터를 기반으로 예금/적금/전세자금대출을 비교하고, 사용자 목적과 자산 정보를 반영해 금융상품을 추천하는 서비스입니다. Django REST backend와 Vue frontend로 구현했습니다.
 
-- Repo: https://github.com/daeyeonkkk/FINAI
-- 핵심: Django REST, Vue, 금융감독원 API, AI 추천, 금융상품 중개 모델링
+강조하고 싶은 지점은 단순 상품 목록이 아니라 가입 상태, 예상 수령액, 사용자 목적 기반 추천을 함께 다룬 점입니다.
 
 ### MonET
 
-Unity Web 기반 금융 교육 러닝 게임입니다.
+Unity Web 기반 금융 교육 러닝 게임입니다. 금융 퀴즈를 별도 학습 화면에 두지 않고, 달리기/전투/보상/성장 루프 안에 넣어 학습 경험을 게임 진행과 연결했습니다.
 
-- Repo: https://github.com/daeyeonkkk/MonET
-- 핵심: Unity Web, Spring Boot, 금융 퀴즈/시뮬레이션 게임 루프
+SSAFY 정책과 팀 소스 보호를 위해 공개 repo에는 내부 코드 대신 실제 원본 파일명 skeleton과 README만 제공합니다.
 
 ### Theseus
 
-agentic development platform 프로젝트입니다.
+agentic development platform을 목표로 한 프로젝트입니다. Spring API server, FastAPI AI core, Kafka event flow, Redis/PostgreSQL/pgvector 기반 상태 관리, RAG/tool planning 구조를 분리했습니다.
 
-- Repo: https://github.com/daeyeonkkk/Theseus
-- 핵심: Spring API, FastAPI AI Core, Kafka event flow, RAG/tool planning
+SSAFY 정책과 팀 소스 보호를 위해 공개 repo에는 내부 코드 대신 실제 원본 파일명 skeleton과 README만 제공합니다.
 
 ## 공개하지 않는 자료
 
-- 개인 증명서, 성적/자격/어학 자료
-- 회사별 자기소개서 초안과 최종 제출본
-- private feedback, coaching note, 지원 전략
-- live secret, token, credential, 배포 key
+다음 자료는 public repo에 올리지 않습니다.
 
-공개 repo는 소개와 검증 가능한 프로젝트 링크 중심으로 유지합니다.
+- 자기소개서 원문, 회사별 지원 전략, private coaching note
+- 성적, 자격, 개인정보, 증빙 PDF, 제출용 문서
+- live secret, token, credential, 배포 key
+- 팀 프로젝트의 비공개 구현 코드와 private history
+
+public repo는 검증 가능한 프로젝트 소개와 공개 가능한 source/spec을 중심으로 관리합니다.
