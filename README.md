@@ -13,6 +13,22 @@ AI 기능을 데모에서 끝내지 않고, backend contract, runtime orchestrat
 - 빠른 프로토타입 이후에도 이어받을 수 있는 문서, 테스트, release gate 남기기
 - FE/BE/AI runtime/infra 사이의 계약을 작게 나누고 검증 가능하게 만들기
 
+## 핵심 포지션
+
+| 축 | 설명 |
+| --- | --- |
+| 기본 직무 | AI 에이전트 백엔드, AI 응용 백엔드, 백엔드/서비스 엔지니어링 |
+| 강점 | 모델 호출을 권한, 상태, 스트리밍, 원격 실행, 실패 복구 기준 안에서 끝까지 이어지게 만드는 일 |
+| 주력 기술 | Python/FastAPI, TypeScript/React, Java/Spring Boot, Django REST Framework, Kafka, Redis, SSE, Docker |
+| 보조 강점 | 제품 화면과 backend contract를 함께 이해하고, public/private 경계를 관리하는 문서화 역량 |
+
+## repo를 읽는 순서
+
+1. **Theseus**: AI agent backend와 비동기 상태 흐름의 대표 근거입니다.
+2. **DreamCatcher**: AI workflow를 제품/runtime/release gate로 묶은 개인 프로젝트입니다.
+3. **GigaStudy**: 음악 도메인 이벤트 모델링과 AI 기능 검증 기준의 근거입니다.
+4. **SARVIS / MonET / FINAI**: SSAFY 팀 프로젝트에서 맡은 역할, 협업, 운영, 풀스택 기여를 보여주는 보조 근거입니다.
+
 ## 공개 프로젝트 맵
 
 | 프로젝트 | 공개 repo | 공개 범위 | 핵심 키워드 |
